@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.xlsx
+*.csv
+*.json
+sample_files/*.txt
+!sample_files/sample_urls.txt
+*.log
+.venv/
+dist/
+build/
+.DS_Store
+Thumbs.db
